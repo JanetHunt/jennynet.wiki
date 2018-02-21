@@ -8,7 +8,7 @@ JennyNet Portal
 - [[Roadmap|Roadmap]]
 
 **External References**
-- [[Kryo|http://code.google.com/p/kryo/]] Java object serialisation
+- [[Kryo|https://github.com/EsotericSoftware/kryo]] Java object serialisation
 
 **Links of Interest**
 - [[Link Notices|Link Notes]]
