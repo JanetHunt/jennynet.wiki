@@ -7,15 +7,15 @@
 #### Version 0.3.0
 - update to newer subsidiary project stati (Kryo et al.)
 - complete wiki user manual
-- implement IDLE state events
+- test IDLE state events, complex transfers and single thread polling
 
-#### Version 0.4.0
-- complete tests for all major cases
+#### Version 1.0.0
+- complete tests for all relevant cases
 - creation of inspector class to monitor transfer statistics and memory usage
 
-#### Version 0.5.0
+#### Version 1.1.0
 - optimised internal thread usage
 - optional thread pool
 
 ---
-edited: 19.02.2018
+edited: 23.02.2018
