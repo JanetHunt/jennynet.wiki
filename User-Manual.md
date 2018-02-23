@@ -3,7 +3,7 @@ JennyNet User Manual
 
 [[Overview|Manual Overview]]  
 [[Client|Client Manual]]  
-[[Server](Server Manual]]  
+[[Server|Server Manual]]  
 [[Connections|Connections Manual]]  
 [[Sending Objects|sending objects]] -- to be done --  
 [[Transmitting Files|sending files]] -- to be done --  
