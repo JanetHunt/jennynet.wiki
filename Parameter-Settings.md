@@ -11,7 +11,7 @@ Parameter | Type | Default | Meaning
 --------- | ---- | ----    | -----
 BASE_THREAD_PRIORITY</font> | int | 5 | priority of the service threads involved in data processing of this layer. This includes threads which deliver received objects to the application or handle outgoing objects handed to the layer.
 TRANSMIT_THREAD_PRIORITY</font> | int | 8 | priority of the core data transmission threads dealing with socket communication.
-TRANSMISSION_PARCEL_SIZE</font> | int | 32768 | the transport capacity (bytes) that a single transmission parcel may assume in maximum.
+*TRANSMISSION_PARCEL_SIZE</font> | int | 32768 | the transport capacity (bytes) that a single transmission parcel may assume in maximum.
 *OBJECT_QUEUE_CAPACITY | int | 200 | capacity of queues handling with data objects per connection.
 *PARCEL_QUEUE_CAPACITY | int | 600 | capacity of queues handling with data parcels per connection.
 TRANSMISSION_SPEED</font> | int | -1 | Baud setting in bytes per second for limitation of sending and receiving data over the network. -1 stands for no limitation, 0 for imposed transmission silence.
