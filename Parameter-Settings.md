@@ -11,12 +11,12 @@ Parameter | Type | Default | Meaning
 --------- | ---- | ----    | -----
 BASE_THREAD_PRIORITY</font> | int | 5 | priority of the service threads involved in data processing of this layer. This includes threads which deliver received objects to the application or handle outgoing objects handed to the layer.
 TRANSMIT_THREAD_PRIORITY</font> | int | 8 | priority of the core data transmission threads dealing with socket communication.
-*TRANSMISSION_PARCEL_SIZE</font> | int | 32768 | the transport capacity (bytes) that a single transmission parcel may assume in maximum.
-*OBJECT_QUEUE_CAPACITY | int | 200 | capacity of queues handling with data objects per connection.
-*PARCEL_QUEUE_CAPACITY | int | 600 | capacity of queues handling with data parcels per connection.
+*TRANSMISSION_PARCEL_SIZE</font> | int | 65536 | the transport capacity (bytes) that a single transmission parcel may assume in maximum.
+*OBJECT_QUEUE_CAPACITY | int | 200 | capacity of queues handling with user data objects per connection.
+*PARCEL_QUEUE_CAPACITY | int | 600 | capacity of queues handling with internal data parcels per connection.
 TRANSMISSION_SPEED</font> | int | -1 | Baud setting in bytes per second for limitation of sending and receiving data over the network. -1 stands for no limitation, 0 for imposed transmission silence.
-ALIVE_PERIOD</font> | int | 20,000 | time (milliseconds) to define the interval by which ALIVE signals will be sent to the remote station. 0 means that no ALIVE signals will be sent.
-CONFIRM_TIMEOUT</font> | int | 10,000 | time (milliseconds) to wait for a communication confirm of the remote station. Some protocol situations require to wait for a CONFIRM signal from remote; value is the double allowed latency time for a single signal run. 
+ALIVE_PERIOD</font> | int | 30,000 | time (milliseconds) to define the interval by which ALIVE signals will be sent to the remote station. 0 means that no ALIVE signals will be sent. Minimum of 10,000.
+CONFIRM_TIMEOUT</font> | int | 15,000 | time (milliseconds) to wait for a communication confirm of the remote station. Some protocol situations require to wait for a CONFIRM signal from remote; value is the double allowed latency time for a single signal run. 
 IDLE_THRESHOLD</font> | int | 0 | amount of bytes exchanged with the remote end per minute (incoming or outgoing) to qualify a connection for BUSY or IDLE status (above or below threshold). 0 for ignore.
 SERIALISATION_METHOD</font> | int | 0 | code number for the object serialisation method used. 0 stands for standard. *Currently only Kryo is active and this setting read-only.*
 MAX_SERIALISE_SIZE</font> | int | 100 M | maximum object serialisation size. objects leading to a larger serialisation size may cause a closing error in the connection. (Does not affect file transmissions.)
