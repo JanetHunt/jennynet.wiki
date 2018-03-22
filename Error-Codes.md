@@ -6,9 +6,9 @@ This is a list of integer error codes which may emerge in replies of the JennyNe
 Code | Occurrence | Impact | Meaning
 ----- | ------- | ------  | ------------------
 0      |      | | no error occurred 
-1 | Connection Disconnected | serious | internal socket error during sending
+1 | Connection Disconnected | serious | socket error during sending
 2 | Connection Disconnected | harmless | serialisation error, probably object size overflow
-3 | Connection Disconnected | serious |  internal socket error during receiving
+3 | Connection Disconnected | serious |  socket error during receiving
 4 | Connection Disconnected | harmless | de-serialisation error, probably object size overflow
 5 | Connection Disconnected | harmless | timeout on ALIVE signals from remote
 6 | Connection Disconnected | harmless | closed by remote (0.3.0+)
