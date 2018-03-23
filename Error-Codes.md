@@ -14,6 +14,7 @@ Code | Occurrence | Impact | Meaning
 5 | Connection Disconnected | harmless | timeout on ALIVE signals from remote
 6 | Connection Disconnected | harmless | closed by remote (0.3.0)
 7 | Connection Disconnected | harmless | timeout on close request to remote (0.3.0)
+8 | Connection Disconnected | harmless | timeout waiting for connection shutdown (0.3.0)
 99 | Connection Disconnected | harmless | Connection lost algorithmic reference and has been closed via "finalize()".
 101 | File Transmission Sender | harmless | Transmission failed due to receiver inability to realise the storage destination. This may occur if the receiver's file-root-path has not been set or if there is a problem with storage accessibility or capacity.
 102 | File Transmission Receiver | harmless | Transmission failed due to local inability to realise the storage destination. This may occur if the local file-root-path has not been set or if there is a problem with storage accessibility or capacity.
